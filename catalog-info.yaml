@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sauce-library
+  description: Shared React UI component library — the secret sauce for consistent UIs
+  annotations:
+    github.com/project-slug: portal-interview/sauce-library
+    backstage.io/techdocs-ref: dir:.
+  links:
+    - url: https://github.com/portal-interview/sauce-library
+      title: GitHub
+spec:
+  type: library
+  lifecycle: production
+  owner: group:portal-interview/team-sauce
